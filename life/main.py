@@ -160,4 +160,7 @@ for i in range(int(area.split('x')[0])):
     for j in range(int(area.split('x')[1])):
         area_map.append([i, j])
 
-main()
+try:
+    main()
+except:
+    print()
